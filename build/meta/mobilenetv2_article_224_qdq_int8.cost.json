@@ -1,0 +1,785 @@
+{
+ "schema": 3,
+ "model": {
+  "name": "mobilenetv2_article_224_qdq_int8",
+  "stedgeai_run": "mobilenetv2_article_224_qdq_int8__n6-nohyper",
+  "profile": "n6-allmems-O3",
+  "epoch_coverage": 1.0,
+  "peak_live_bytes": 1505280,
+  "peak_live_epoch": 6,
+  "peak_live_by_pool": {
+   "npuRAM": 301056,
+   "flexMEM": 1204224
+  }
+ },
+ "fit": {
+  "mpool": "scripts/N6_scripts/my_mpools/stm32n6__noHyperRAM.mpool",
+  "no_hyperram": {
+   "ok": true,
+   "unallocated_bytes": null,
+   "verdict": "fits"
+  },
+  "actors_from": "n6-nohyper"
+ },
+ "actors": {
+  "CONV2D_BIAS_0": {
+   "compute_cycles": 752640,
+   "weight_fetch_cycles": 5184,
+   "act_mem_cycles": 305760,
+   "macc": 11314688,
+   "epochs": [
+    1,
+    2
+   ],
+   "peak_live_bytes": 551936,
+   "peak_live_epoch": 2,
+   "peak_live_by_pool": {
+    "npuRAM": 551936
+   }
+  },
+  "CONV2D_BIAS_1": {
+   "compute_cycles": 401408,
+   "weight_fetch_cycles": 6912,
+   "act_mem_cycles": 125440,
+   "macc": 14852096,
+   "epochs": [
+    3
+   ],
+   "peak_live_bytes": 802816,
+   "peak_live_epoch": 3,
+   "peak_live_by_pool": {
+    "npuRAM": 802816
+   }
+  },
+  "CONV2D_BIAS_2": {
+   "compute_cycles": 200704,
+   "weight_fetch_cycles": 1020,
+   "act_mem_cycles": 31360,
+   "macc": 6522880,
+   "epochs": [
+    4
+   ],
+   "peak_live_bytes": 602112,
+   "peak_live_epoch": 4,
+   "peak_live_by_pool": {
+    "npuRAM": 602112
+   }
+  },
+  "CONV2D_BIAS_3": {
+   "compute_cycles": 1204224,
+   "weight_fetch_cycles": 9216,
+   "act_mem_cycles": 376320,
+   "macc": 20471808,
+   "epochs": [
+    5
+   ],
+   "peak_live_bytes": 1404928,
+   "peak_live_epoch": 5,
+   "peak_live_by_pool": {
+    "npuRAM": 200704,
+    "flexMEM": 1204224
+   }
+  },
+  "CONV2D_BIAS_4": {
+   "compute_cycles": 602112,
+   "weight_fetch_cycles": 20736,
+   "act_mem_cycles": 2017280,
+   "macc": 11139072,
+   "epochs": [
+    6
+   ],
+   "peak_live_bytes": 1505280,
+   "peak_live_epoch": 6,
+   "peak_live_by_pool": {
+    "npuRAM": 301056,
+    "flexMEM": 1204224
+   }
+  },
+  "CONV2D_BIAS_5": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 13824,
+   "act_mem_cycles": 18816,
+   "macc": 7262976,
+   "epochs": [
+    7
+   ],
+   "peak_live_bytes": 376320,
+   "peak_live_epoch": 7,
+   "peak_live_by_pool": {
+    "npuRAM": 376320
+   }
+  },
+  "CONV2D_BIAS_6": {
+   "compute_cycles": 451584,
+   "weight_fetch_cycles": 20736,
+   "act_mem_cycles": 70560,
+   "macc": 11289600,
+   "epochs": [
+    8
+   ],
+   "peak_live_bytes": 526848,
+   "peak_live_epoch": 8,
+   "peak_live_by_pool": {
+    "npuRAM": 526848
+   }
+  },
+  "CONV2D_BIAS_7": {
+   "compute_cycles": 451584,
+   "weight_fetch_cycles": 31104,
+   "act_mem_cycles": 141120,
+   "macc": 16708608,
+   "epochs": [
+    9
+   ],
+   "peak_live_bytes": 978432,
+   "peak_live_epoch": 9,
+   "peak_live_by_pool": {
+    "npuRAM": 978432
+   }
+  },
+  "CONV2D_BIAS_8": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 6912,
+   "act_mem_cycles": 28224,
+   "macc": 10913280,
+   "epochs": [
+    10
+   ],
+   "peak_live_bytes": 602112,
+   "peak_live_epoch": 10,
+   "peak_live_by_pool": {
+    "npuRAM": 602112
+   }
+  },
+  "CONV2D_BIAS_9": {
+   "compute_cycles": 451584,
+   "weight_fetch_cycles": 20736,
+   "act_mem_cycles": 70560,
+   "macc": 11289600,
+   "epochs": [
+    11
+   ],
+   "peak_live_bytes": 526848,
+   "peak_live_epoch": 11,
+   "peak_live_by_pool": {
+    "npuRAM": 526848
+   }
+  },
+  "CONV2D_BIAS_10": {
+   "compute_cycles": 225792,
+   "weight_fetch_cycles": 31104,
+   "act_mem_cycles": 282240,
+   "macc": 4177152,
+   "epochs": [
+    12
+   ],
+   "peak_live_bytes": 564480,
+   "peak_live_epoch": 12,
+   "peak_live_by_pool": {
+    "npuRAM": 564480
+   }
+  },
+  "CONV2D_BIAS_11": {
+   "compute_cycles": 37632,
+   "weight_fetch_cycles": 9216,
+   "act_mem_cycles": 14112,
+   "macc": 3625216,
+   "epochs": [
+    13
+   ],
+   "peak_live_bytes": 137984,
+   "peak_live_epoch": 13,
+   "peak_live_by_pool": {
+    "npuRAM": 137984
+   }
+  },
+  "CONV2D_BIAS_12": {
+   "compute_cycles": 150528,
+   "weight_fetch_cycles": 36864,
+   "act_mem_cycles": 54880,
+   "macc": 4967424,
+   "epochs": [
+    14
+   ],
+   "peak_live_bytes": 175616,
+   "peak_live_epoch": 14,
+   "peak_live_by_pool": {
+    "npuRAM": 175616
+   }
+  },
+  "CONV2D_BIAS_13": {
+   "compute_cycles": 150528,
+   "weight_fetch_cycles": 41472,
+   "act_mem_cycles": 94080,
+   "macc": 5569536,
+   "epochs": [
+    15
+   ],
+   "peak_live_bytes": 326144,
+   "peak_live_epoch": 15,
+   "peak_live_by_pool": {
+    "npuRAM": 326144
+   }
+  },
+  "CONV2D_BIAS_14": {
+   "compute_cycles": 50176,
+   "weight_fetch_cycles": 12288,
+   "act_mem_cycles": 21952,
+   "macc": 4841984,
+   "epochs": [
+    16
+   ],
+   "peak_live_bytes": 200704,
+   "peak_live_epoch": 16,
+   "peak_live_by_pool": {
+    "npuRAM": 200704
+   }
+  },
+  "CONV2D_BIAS_15": {
+   "compute_cycles": 150528,
+   "weight_fetch_cycles": 36864,
+   "act_mem_cycles": 54880,
+   "macc": 4967424,
+   "epochs": [
+    17
+   ],
+   "peak_live_bytes": 175616,
+   "peak_live_epoch": 17,
+   "peak_live_by_pool": {
+    "npuRAM": 175616
+   }
+  },
+  "CONV2D_BIAS_16": {
+   "compute_cycles": 150528,
+   "weight_fetch_cycles": 41472,
+   "act_mem_cycles": 94080,
+   "macc": 5569536,
+   "epochs": [
+    18
+   ],
+   "peak_live_bytes": 326144,
+   "peak_live_epoch": 18,
+   "peak_live_by_pool": {
+    "npuRAM": 326144
+   }
+  },
+  "CONV2D_BIAS_17": {
+   "compute_cycles": 50176,
+   "weight_fetch_cycles": 12288,
+   "act_mem_cycles": 21952,
+   "macc": 4841984,
+   "epochs": [
+    19
+   ],
+   "peak_live_bytes": 200704,
+   "peak_live_epoch": 19,
+   "peak_live_by_pool": {
+    "npuRAM": 200704
+   }
+  },
+  "CONV2D_BIAS_18": {
+   "compute_cycles": 150528,
+   "weight_fetch_cycles": 12288,
+   "act_mem_cycles": 33973,
+   "macc": 4967424,
+   "epochs": [
+    20
+   ],
+   "peak_live_bytes": 175616,
+   "peak_live_epoch": 20,
+   "peak_live_by_pool": {
+    "npuRAM": 175616
+   }
+  },
+  "CONV2D_BIAS_19": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 41472,
+   "act_mem_cycles": 105840,
+   "macc": 1392384,
+   "epochs": [
+    21
+   ],
+   "peak_live_bytes": 188160,
+   "peak_live_epoch": 21,
+   "peak_live_by_pool": {
+    "npuRAM": 188160
+   }
+  },
+  "CONV2D_BIAS_20": {
+   "compute_cycles": 25088,
+   "weight_fetch_cycles": 24576,
+   "act_mem_cycles": 9016,
+   "macc": 2414720,
+   "epochs": [
+    22
+   ],
+   "peak_live_bytes": 50176,
+   "peak_live_epoch": 22,
+   "peak_live_by_pool": {
+    "npuRAM": 50176
+   }
+  },
+  "CONV2D_BIAS_21": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 147456,
+   "act_mem_cycles": 43120,
+   "macc": 4892160,
+   "epochs": [
+    23
+   ],
+   "peak_live_bytes": 87808,
+   "peak_live_epoch": 23,
+   "peak_live_by_pool": {
+    "npuRAM": 87808
+   }
+  },
+  "CONV2D_BIAS_22": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 41472,
+   "act_mem_cycles": 94080,
+   "macc": 1430016,
+   "epochs": [
+    24
+   ],
+   "peak_live_bytes": 163072,
+   "peak_live_epoch": 24,
+   "peak_live_by_pool": {
+    "npuRAM": 163072
+   }
+  },
+  "CONV2D_BIAS_23": {
+   "compute_cycles": 33451,
+   "weight_fetch_cycles": 49152,
+   "act_mem_cycles": 14420,
+   "macc": 4829440,
+   "epochs": [
+    25
+   ],
+   "peak_live_bytes": 100352,
+   "peak_live_epoch": 25,
+   "peak_live_by_pool": {
+    "npuRAM": 100352
+   }
+  },
+  "CONV2D_BIAS_24": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 147456,
+   "act_mem_cycles": 43120,
+   "macc": 4892160,
+   "epochs": [
+    26
+   ],
+   "peak_live_bytes": 87808,
+   "peak_live_epoch": 26,
+   "peak_live_by_pool": {
+    "npuRAM": 87808
+   }
+  },
+  "CONV2D_BIAS_25": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 41472,
+   "act_mem_cycles": 94080,
+   "macc": 1430016,
+   "epochs": [
+    27
+   ],
+   "peak_live_bytes": 163072,
+   "peak_live_epoch": 27,
+   "peak_live_by_pool": {
+    "npuRAM": 163072
+   }
+  },
+  "CONV2D_BIAS_26": {
+   "compute_cycles": 33451,
+   "weight_fetch_cycles": 49152,
+   "act_mem_cycles": 14420,
+   "macc": 4829440,
+   "epochs": [
+    28
+   ],
+   "peak_live_bytes": 100352,
+   "peak_live_epoch": 28,
+   "peak_live_by_pool": {
+    "npuRAM": 100352
+   }
+  },
+  "CONV2D_BIAS_27": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 147456,
+   "act_mem_cycles": 43120,
+   "macc": 4892160,
+   "epochs": [
+    29
+   ],
+   "peak_live_bytes": 87808,
+   "peak_live_epoch": 29,
+   "peak_live_by_pool": {
+    "npuRAM": 87808
+   }
+  },
+  "CONV2D_BIAS_28": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 41472,
+   "act_mem_cycles": 94080,
+   "macc": 1430016,
+   "epochs": [
+    30
+   ],
+   "peak_live_bytes": 163072,
+   "peak_live_epoch": 30,
+   "peak_live_by_pool": {
+    "npuRAM": 163072
+   }
+  },
+  "CONV2D_BIAS_29": {
+   "compute_cycles": 33451,
+   "weight_fetch_cycles": 49152,
+   "act_mem_cycles": 14420,
+   "macc": 4829440,
+   "epochs": [
+    31
+   ],
+   "peak_live_bytes": 100352,
+   "peak_live_epoch": 31,
+   "peak_live_by_pool": {
+    "npuRAM": 100352
+   }
+  },
+  "CONV2D_BIAS_30": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 147456,
+   "act_mem_cycles": 43120,
+   "macc": 4892160,
+   "epochs": [
+    32
+   ],
+   "peak_live_bytes": 87808,
+   "peak_live_epoch": 32,
+   "peak_live_by_pool": {
+    "npuRAM": 87808
+   }
+  },
+  "CONV2D_BIAS_31": {
+   "compute_cycles": 75264,
+   "weight_fetch_cycles": 41472,
+   "act_mem_cycles": 94080,
+   "macc": 1430016,
+   "epochs": [
+    33
+   ],
+   "peak_live_bytes": 150528,
+   "peak_live_epoch": 33,
+   "peak_live_by_pool": {
+    "npuRAM": 150528
+   }
+  },
+  "CONV2D_BIAS_32": {
+   "compute_cycles": 33451,
+   "weight_fetch_cycles": 73728,
+   "act_mem_cycles": 13440,
+   "macc": 7234752,
+   "epochs": [
+    34
+   ],
+   "peak_live_bytes": 94080,
+   "peak_live_epoch": 34,
+   "peak_live_by_pool": {
+    "npuRAM": 94080
+   }
+  },
+  "CONV2D_BIAS_33": {
+   "compute_cycles": 112896,
+   "weight_fetch_cycles": 428544,
+   "act_mem_cycles": 88200,
+   "macc": 11007360,
+   "epochs": [
+    35
+   ],
+   "peak_live_bytes": 131712,
+   "peak_live_epoch": 35,
+   "peak_live_by_pool": {
+    "npuRAM": 131712
+   }
+  },
+  "CONV2D_BIAS_34": {
+   "compute_cycles": 112896,
+   "weight_fetch_cycles": 158976,
+   "act_mem_cycles": 141120,
+   "macc": 2201472,
+   "epochs": [
+    36
+   ],
+   "peak_live_bytes": 244608,
+   "peak_live_epoch": 36,
+   "peak_live_by_pool": {
+    "npuRAM": 244608
+   }
+  },
+  "CONV2D_BIAS_35": {
+   "compute_cycles": 50176,
+   "weight_fetch_cycles": 110592,
+   "act_mem_cycles": 40278,
+   "macc": 10856832,
+   "epochs": [
+    37
+   ],
+   "peak_live_bytes": 159936,
+   "peak_live_epoch": 37,
+   "peak_live_by_pool": {
+    "npuRAM": 159936
+   }
+  },
+  "CONV2D_BIAS_36": {
+   "compute_cycles": 112896,
+   "weight_fetch_cycles": 428544,
+   "act_mem_cycles": 88200,
+   "macc": 11007360,
+   "epochs": [
+    38
+   ],
+   "peak_live_bytes": 141120,
+   "peak_live_epoch": 38,
+   "peak_live_by_pool": {
+    "npuRAM": 141120
+   }
+  },
+  "CONV2D_BIAS_37": {
+   "compute_cycles": 112896,
+   "weight_fetch_cycles": 158976,
+   "act_mem_cycles": 141120,
+   "macc": 2201472,
+   "epochs": [
+    39
+   ],
+   "peak_live_bytes": 244608,
+   "peak_live_epoch": 39,
+   "peak_live_by_pool": {
+    "npuRAM": 244608
+   }
+  },
+  "CONV2D_BIAS_38": {
+   "compute_cycles": 50176,
+   "weight_fetch_cycles": 110592,
+   "act_mem_cycles": 40278,
+   "macc": 10856832,
+   "epochs": [
+    40
+   ],
+   "peak_live_bytes": 159936,
+   "peak_live_epoch": 40,
+   "peak_live_by_pool": {
+    "npuRAM": 159936
+   }
+  },
+  "CONV2D_BIAS_39": {
+   "compute_cycles": 112896,
+   "weight_fetch_cycles": 428544,
+   "act_mem_cycles": 88200,
+   "macc": 11007360,
+   "epochs": [
+    41
+   ],
+   "peak_live_bytes": 141120,
+   "peak_live_epoch": 41,
+   "peak_live_by_pool": {
+    "npuRAM": 141120
+   }
+  },
+  "CONV2D_BIAS_40": {
+   "compute_cycles": 56448,
+   "weight_fetch_cycles": 110592,
+   "act_mem_cycles": 158760,
+   "macc": 550368,
+   "epochs": [
+    42
+   ],
+   "peak_live_bytes": 141120,
+   "peak_live_epoch": 42,
+   "peak_live_by_pool": {
+    "npuRAM": 141120
+   }
+  },
+  "CONV2D_BIAS_41": {
+   "compute_cycles": 30720,
+   "weight_fetch_cycles": 184320,
+   "act_mem_cycles": 17321,
+   "macc": 4519760,
+   "epochs": [
+    43
+   ],
+   "peak_live_bytes": 38024,
+   "peak_live_epoch": 43,
+   "peak_live_by_pool": {
+    "npuRAM": 38024
+   }
+  },
+  "CONV2D_BIAS_42": {
+   "compute_cycles": 153600,
+   "weight_fetch_cycles": 1002240,
+   "act_mem_cycles": 41649,
+   "macc": 7596960,
+   "epochs": [
+    44
+   ],
+   "peak_live_bytes": 59192,
+   "peak_live_epoch": 44,
+   "peak_live_by_pool": {
+    "npuRAM": 59192
+   }
+  },
+  "CONV2D_BIAS_43": {
+   "compute_cycles": 47040,
+   "weight_fetch_cycles": 132480,
+   "act_mem_cycles": 117600,
+   "macc": 493920,
+   "epochs": [
+    45
+   ],
+   "peak_live_bytes": 104272,
+   "peak_live_epoch": 45,
+   "peak_live_by_pool": {
+    "npuRAM": 104272
+   }
+  },
+  "CONV2D_BIAS_44": {
+   "compute_cycles": 51200,
+   "weight_fetch_cycles": 307200,
+   "act_mem_cycles": 22074,
+   "macc": 7534240,
+   "epochs": [
+    46
+   ],
+   "peak_live_bytes": 64680,
+   "peak_live_epoch": 46,
+   "peak_live_by_pool": {
+    "npuRAM": 64680
+   }
+  },
+  "CONV2D_BIAS_45": {
+   "compute_cycles": 153600,
+   "weight_fetch_cycles": 1002240,
+   "act_mem_cycles": 41649,
+   "macc": 7596960,
+   "epochs": [
+    47
+   ],
+   "peak_live_bytes": 59192,
+   "peak_live_epoch": 47,
+   "peak_live_by_pool": {
+    "npuRAM": 59192
+   }
+  },
+  "CONV2D_BIAS_46": {
+   "compute_cycles": 47040,
+   "weight_fetch_cycles": 132480,
+   "act_mem_cycles": 117600,
+   "macc": 493920,
+   "epochs": [
+    48
+   ],
+   "peak_live_bytes": 104272,
+   "peak_live_epoch": 48,
+   "peak_live_by_pool": {
+    "npuRAM": 104272
+   }
+  },
+  "CONV2D_BIAS_47": {
+   "compute_cycles": 51200,
+   "weight_fetch_cycles": 307200,
+   "act_mem_cycles": 22074,
+   "macc": 7534240,
+   "epochs": [
+    49
+   ],
+   "peak_live_bytes": 64680,
+   "peak_live_epoch": 49,
+   "peak_live_by_pool": {
+    "npuRAM": 64680
+   }
+  },
+  "CONV2D_BIAS_48": {
+   "compute_cycles": 153600,
+   "weight_fetch_cycles": 1002240,
+   "act_mem_cycles": 41649,
+   "macc": 7596960,
+   "epochs": [
+    50
+   ],
+   "peak_live_bytes": 59192,
+   "peak_live_epoch": 50,
+   "peak_live_by_pool": {
+    "npuRAM": 59192
+   }
+  },
+  "CONV2D_BIAS_49": {
+   "compute_cycles": 47040,
+   "weight_fetch_cycles": 132480,
+   "act_mem_cycles": 117600,
+   "macc": 493920,
+   "epochs": [
+    51
+   ],
+   "peak_live_bytes": 96432,
+   "peak_live_epoch": 51,
+   "peak_live_by_pool": {
+    "npuRAM": 96432
+   }
+  },
+  "CONV2D_BIAS_50": {
+   "compute_cycles": 102400,
+   "weight_fetch_cycles": 614400,
+   "act_mem_cycles": 41699,
+   "macc": 15060640,
+   "epochs": [
+    52
+   ],
+   "peak_live_bytes": 64680,
+   "peak_live_epoch": 52,
+   "peak_live_by_pool": {
+    "npuRAM": 64680
+   }
+  },
+  "CONV2D_BIAS_51": {
+   "compute_cycles": 204800,
+   "weight_fetch_cycles": 1282560,
+   "act_mem_cycles": 42974,
+   "macc": 10066880,
+   "epochs": [
+    53
+   ],
+   "peak_live_bytes": 19704,
+   "peak_live_epoch": 53,
+   "peak_live_by_pool": {
+    "npuRAM": 19704
+   }
+  },
+  "GLOBAL_AVGPOOL_0": {
+   "compute_cycles": 204800,
+   "weight_fetch_cycles": 1282560,
+   "act_mem_cycles": 42974,
+   "macc": 10066880,
+   "epochs": [
+    53
+   ],
+   "peak_live_bytes": 19704,
+   "peak_live_epoch": 53,
+   "peak_live_by_pool": {
+    "npuRAM": 19704
+   }
+  },
+  "GEMM_0": {
+   "compute_cycles": 426667,
+   "weight_fetch_cycles": 2571996,
+   "act_mem_cycles": 2016,
+   "macc": 1281000,
+   "epochs": [
+    54
+   ],
+   "peak_live_bytes": 4064,
+   "peak_live_epoch": 54,
+   "peak_live_by_pool": {
+    "npuRAM": 4064
+   }
+  }
+ }
+}

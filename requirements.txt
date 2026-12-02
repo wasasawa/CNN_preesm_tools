@@ -1,0 +1,23 @@
+# Core — needed by everything (conversion, IR, export).
+onnx>=1.19
+numpy>=2.0
+
+# The PREESM cost sheet.  xlwt writes the .xls PREESM imports; xlrd reads a
+# sheet back (stage_cost.py, the homemade_onnx checks); openpyxl is only used
+# when you ask for .xlsx output instead.
+#
+# xlwt is unmaintained and writes the legacy BIFF .xls format.  That is not an
+# oversight: PREESM's scenario importer reads .xls, not .xlsx.
+xlwt>=1.3
+xlrd>=2.0
+openpyxl>=3.1
+
+# Only `run.py verify` (conversion/round_trip.py) needs a runtime to compare
+# ONNX against the IR round trip.  Everything else works without it.
+onnxruntime>=1.20
+
+# NOT listed, on purpose:
+#   ST Edge AI Core   not pip-installable - set STEDGEAI_ROOT (see the README)
+#   tqdm, colorama, pyserial
+#                     needed by ST's own stm_ai_runner, which runs under the
+#                     SYSTEM interpreter (STEDGEAI_PYTHON), not this venv

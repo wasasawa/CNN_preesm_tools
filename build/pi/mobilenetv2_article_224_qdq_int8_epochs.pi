@@ -1,0 +1,1563 @@
+<?xml version="1.0" ?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+  <graph edgedefault="directed">
+    <data key="name">mobilenetv2_article_224_qdq_int8_epochs</data>
+    <node id="LOAD_INPUT_0" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_input.h</data>
+      <loop name="load_cifar_image_int8">
+        <param direction="IN" isConfig="true" name="InputSize" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="InputSize"/>
+      <port kind="output" name="output" expr="150528" annotation="NONE"/>
+    </node>
+    <node id="InputSize_150528" kind="param" expr="150528"/>
+    <node id="LOAD_WEIGHTS_1" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="1" annotation="NONE"/>
+    </node>
+    <node id="offset_0" kind="param" expr="0"/>
+    <node id="size_1" kind="param" expr="1"/>
+    <node id="LOAD_WEIGHTS_2" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="1057" annotation="NONE"/>
+    </node>
+    <node id="offset_1" kind="param" expr="1"/>
+    <node id="size_1057" kind="param" expr="1057"/>
+    <node id="LOAD_WEIGHTS_3" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="1345" annotation="NONE"/>
+    </node>
+    <node id="offset_1058" kind="param" expr="1058"/>
+    <node id="size_1345" kind="param" expr="1345"/>
+    <node id="LOAD_WEIGHTS_4" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="609" annotation="NONE"/>
+    </node>
+    <node id="offset_2403" kind="param" expr="2403"/>
+    <node id="size_609" kind="param" expr="609"/>
+    <node id="LOAD_WEIGHTS_5" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="2113" annotation="NONE"/>
+    </node>
+    <node id="offset_3012" kind="param" expr="3012"/>
+    <node id="size_2113" kind="param" expr="2113"/>
+    <node id="LOAD_WEIGHTS_6" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="4033" annotation="NONE"/>
+    </node>
+    <node id="offset_5125" kind="param" expr="5125"/>
+    <node id="size_4033" kind="param" expr="4033"/>
+    <node id="LOAD_WEIGHTS_7" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="2448" annotation="NONE"/>
+    </node>
+    <node id="offset_9158" kind="param" expr="9158"/>
+    <node id="size_2448" kind="param" expr="2448"/>
+    <node id="LOAD_WEIGHTS_8" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="4321" annotation="NONE"/>
+    </node>
+    <node id="offset_11606" kind="param" expr="11606"/>
+    <node id="size_4321" kind="param" expr="4321"/>
+    <node id="LOAD_WEIGHTS_9" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="6049" annotation="NONE"/>
+    </node>
+    <node id="offset_15927" kind="param" expr="15927"/>
+    <node id="size_6049" kind="param" expr="6049"/>
+    <node id="LOAD_WEIGHTS_10" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="3600" annotation="NONE"/>
+    </node>
+    <node id="offset_21976" kind="param" expr="21976"/>
+    <node id="size_3600" kind="param" expr="3600"/>
+    <node id="LOAD_WEIGHTS_11" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="4321" annotation="NONE"/>
+    </node>
+    <node id="offset_25576" kind="param" expr="25576"/>
+    <node id="LOAD_WEIGHTS_12" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="6049" annotation="NONE"/>
+    </node>
+    <node id="offset_29897" kind="param" expr="29897"/>
+    <node id="LOAD_WEIGHTS_13" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="4800" annotation="NONE"/>
+    </node>
+    <node id="offset_35946" kind="param" expr="35946"/>
+    <node id="size_4800" kind="param" expr="4800"/>
+    <node id="LOAD_WEIGHTS_14" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="7297" annotation="NONE"/>
+    </node>
+    <node id="offset_40746" kind="param" expr="40746"/>
+    <node id="size_7297" kind="param" expr="7297"/>
+    <node id="LOAD_WEIGHTS_15" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="8065" annotation="NONE"/>
+    </node>
+    <node id="offset_48043" kind="param" expr="48043"/>
+    <node id="size_8065" kind="param" expr="8065"/>
+    <node id="LOAD_WEIGHTS_16" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="6336" annotation="NONE"/>
+    </node>
+    <node id="offset_56108" kind="param" expr="56108"/>
+    <node id="size_6336" kind="param" expr="6336"/>
+    <node id="LOAD_WEIGHTS_17" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="7297" annotation="NONE"/>
+    </node>
+    <node id="offset_62444" kind="param" expr="62444"/>
+    <node id="LOAD_WEIGHTS_18" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="8065" annotation="NONE"/>
+    </node>
+    <node id="offset_69741" kind="param" expr="69741"/>
+    <node id="LOAD_WEIGHTS_19" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="6336" annotation="NONE"/>
+    </node>
+    <node id="offset_77806" kind="param" expr="77806"/>
+    <node id="LOAD_WEIGHTS_20" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="7297" annotation="NONE"/>
+    </node>
+    <node id="offset_84142" kind="param" expr="84142"/>
+    <node id="LOAD_WEIGHTS_21" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="8065" annotation="NONE"/>
+    </node>
+    <node id="offset_91439" kind="param" expr="91439"/>
+    <node id="LOAD_WEIGHTS_22" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="12672" annotation="NONE"/>
+    </node>
+    <node id="offset_99504" kind="param" expr="99504"/>
+    <node id="size_12672" kind="param" expr="12672"/>
+    <node id="LOAD_WEIGHTS_23" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="26881" annotation="NONE"/>
+    </node>
+    <node id="offset_112176" kind="param" expr="112176"/>
+    <node id="size_26881" kind="param" expr="26881"/>
+    <node id="LOAD_WEIGHTS_24" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="9217" annotation="NONE"/>
+    </node>
+    <node id="offset_139057" kind="param" expr="139057"/>
+    <node id="size_9217" kind="param" expr="9217"/>
+    <node id="LOAD_WEIGHTS_25" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="24972" annotation="NONE"/>
+    </node>
+    <node id="offset_148274" kind="param" expr="148274"/>
+    <node id="size_24972" kind="param" expr="24972"/>
+    <node id="LOAD_WEIGHTS_26" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="26881" annotation="NONE"/>
+    </node>
+    <node id="offset_173246" kind="param" expr="173246"/>
+    <node id="LOAD_WEIGHTS_27" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="9217" annotation="NONE"/>
+    </node>
+    <node id="offset_200127" kind="param" expr="200127"/>
+    <node id="LOAD_WEIGHTS_28" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="24972" annotation="NONE"/>
+    </node>
+    <node id="offset_209344" kind="param" expr="209344"/>
+    <node id="LOAD_WEIGHTS_29" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="26881" annotation="NONE"/>
+    </node>
+    <node id="offset_234316" kind="param" expr="234316"/>
+    <node id="LOAD_WEIGHTS_30" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="9217" annotation="NONE"/>
+    </node>
+    <node id="offset_261197" kind="param" expr="261197"/>
+    <node id="LOAD_WEIGHTS_31" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="24972" annotation="NONE"/>
+    </node>
+    <node id="offset_270414" kind="param" expr="270414"/>
+    <node id="LOAD_WEIGHTS_32" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="26881" annotation="NONE"/>
+    </node>
+    <node id="offset_295386" kind="param" expr="295386"/>
+    <node id="LOAD_WEIGHTS_33" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="9217" annotation="NONE"/>
+    </node>
+    <node id="offset_322267" kind="param" expr="322267"/>
+    <node id="LOAD_WEIGHTS_34" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="37440" annotation="NONE"/>
+    </node>
+    <node id="offset_331484" kind="param" expr="331484"/>
+    <node id="size_37440" kind="param" expr="37440"/>
+    <node id="LOAD_WEIGHTS_35" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="87553" annotation="NONE"/>
+    </node>
+    <node id="offset_368924" kind="param" expr="368924"/>
+    <node id="size_87553" kind="param" expr="87553"/>
+    <node id="LOAD_WEIGHTS_36" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="42625" annotation="NONE"/>
+    </node>
+    <node id="offset_456477" kind="param" expr="456477"/>
+    <node id="size_42625" kind="param" expr="42625"/>
+    <node id="LOAD_WEIGHTS_37" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="55872" annotation="NONE"/>
+    </node>
+    <node id="offset_499102" kind="param" expr="499102"/>
+    <node id="size_55872" kind="param" expr="55872"/>
+    <node id="LOAD_WEIGHTS_38" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="87553" annotation="NONE"/>
+    </node>
+    <node id="offset_554974" kind="param" expr="554974"/>
+    <node id="LOAD_WEIGHTS_39" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="42625" annotation="NONE"/>
+    </node>
+    <node id="offset_642527" kind="param" expr="642527"/>
+    <node id="LOAD_WEIGHTS_40" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="55872" annotation="NONE"/>
+    </node>
+    <node id="offset_685152" kind="param" expr="685152"/>
+    <node id="LOAD_WEIGHTS_41" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="87553" annotation="NONE"/>
+    </node>
+    <node id="offset_741024" kind="param" expr="741024"/>
+    <node id="LOAD_WEIGHTS_42" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="26497" annotation="NONE"/>
+    </node>
+    <node id="offset_828577" kind="param" expr="828577"/>
+    <node id="size_26497" kind="param" expr="26497"/>
+    <node id="LOAD_WEIGHTS_43" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="93120" annotation="NONE"/>
+    </node>
+    <node id="offset_855074" kind="param" expr="855074"/>
+    <node id="size_93120" kind="param" expr="93120"/>
+    <node id="LOAD_WEIGHTS_44" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="180481" annotation="NONE"/>
+    </node>
+    <node id="offset_948194" kind="param" expr="948194"/>
+    <node id="size_180481" kind="param" expr="180481"/>
+    <node id="LOAD_WEIGHTS_45" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="35521" annotation="NONE"/>
+    </node>
+    <node id="offset_1128675" kind="param" expr="1128675"/>
+    <node id="size_35521" kind="param" expr="35521"/>
+    <node id="LOAD_WEIGHTS_46" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="154560" annotation="NONE"/>
+    </node>
+    <node id="offset_1164196" kind="param" expr="1164196"/>
+    <node id="size_154560" kind="param" expr="154560"/>
+    <node id="LOAD_WEIGHTS_47" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="180481" annotation="NONE"/>
+    </node>
+    <node id="offset_1318756" kind="param" expr="1318756"/>
+    <node id="LOAD_WEIGHTS_48" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="35521" annotation="NONE"/>
+    </node>
+    <node id="offset_1499237" kind="param" expr="1499237"/>
+    <node id="LOAD_WEIGHTS_49" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="154560" annotation="NONE"/>
+    </node>
+    <node id="offset_1534758" kind="param" expr="1534758"/>
+    <node id="LOAD_WEIGHTS_50" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="180481" annotation="NONE"/>
+    </node>
+    <node id="offset_1689318" kind="param" expr="1689318"/>
+    <node id="LOAD_WEIGHTS_51" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="35521" annotation="NONE"/>
+    </node>
+    <node id="offset_1869799" kind="param" expr="1869799"/>
+    <node id="LOAD_WEIGHTS_52" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="309120" annotation="NONE"/>
+    </node>
+    <node id="offset_1905320" kind="param" expr="1905320"/>
+    <node id="size_309120" kind="param" expr="309120"/>
+    <node id="LOAD_WEIGHTS_53" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="445442" annotation="NONE"/>
+    </node>
+    <node id="offset_2214440" kind="param" expr="2214440"/>
+    <node id="size_445442" kind="param" expr="445442"/>
+    <node id="LOAD_WEIGHTS_54" kind="actor" period="0">
+      <data key="graph_desc">Code/include/load_weights.h</data>
+      <loop name="loadWeights">
+        <param direction="IN" isConfig="true" name="offset" type="int"/>
+        <param direction="IN" isConfig="true" name="size" type="int"/>
+        <param direction="OUT" isConfig="false" name="output" type="int8_t"/>
+      </loop>
+      <port kind="cfg_input" name="offset"/>
+      <port kind="cfg_input" name="size"/>
+      <port kind="output" name="output" expr="1285000" annotation="NONE"/>
+    </node>
+    <node id="offset_2659882" kind="param" expr="2659882"/>
+    <node id="size_1285000" kind="param" expr="1285000"/>
+    <node id="EPOCH_1" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_1">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="150528" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="1" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="150528" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_2" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_2">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="150528" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="1057" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="401408" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_3" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_3">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="401408" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="1345" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="401408" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_4" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_4">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="401408" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="609" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="200704" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_5" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_5">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="200704" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="2113" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="1204224" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_6" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_6">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="1204224" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="4033" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="301056" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_7" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_7">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="301056" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="2448" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_8" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_8">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="4321" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="451584" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_9" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_9">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="451584" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="6049" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="451584" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_10" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_10">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="75264" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="451584" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="3600" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_11" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_11">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="4321" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="451584" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_12" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_12">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="451584" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="6049" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="112896" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_13" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_13">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="112896" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="4800" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="25088" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="25088" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_14" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_14">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="25088" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="7297" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="150528" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_15" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_15">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="150528" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="8065" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="150528" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_16" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_16">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="25088" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="150528" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="6336" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="25088" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="25088" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_17" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_17">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="25088" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="7297" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="150528" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_18" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_18">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="150528" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="8065" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="150528" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_19" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_19">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="25088" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="150528" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="6336" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="25088" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_20" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_20">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="25088" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="7297" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="150528" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_21" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_21">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="150528" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="8065" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="37632" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_22" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_22">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="37632" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="12672" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="12544" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="12544" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_23" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_23">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="12544" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="26881" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_24" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_24">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="9217" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_25" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_25">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="12544" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="24972" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="12544" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="12544" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_26" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_26">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="12544" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="26881" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_27" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_27">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="9217" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_28" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_28">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="12544" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="24972" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="12544" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="12544" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_29" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_29">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="12544" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="26881" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_30" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_30">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="9217" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_31" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_31">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="12544" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="24972" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="12544" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_32" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_32">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="12544" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="26881" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_33" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_33">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="9217" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="75264" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_34" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_34">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="75264" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="37440" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="18816" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="18816" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_35" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_35">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="18816" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="87553" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="112896" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_36" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_36">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="112896" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="42625" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="112896" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_37" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_37">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="18816" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="112896" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="55872" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="18816" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="18816" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_38" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_38">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="18816" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="87553" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="112896" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_39" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_39">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="112896" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="42625" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="112896" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_40" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_40">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="18816" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="112896" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="55872" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="18816" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_41" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_41">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="18816" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="87553" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="112896" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_42" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_42">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="112896" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="26497" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="28224" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_43" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_43">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="28224" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="93120" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="7840" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="7840" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_44" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_44">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="7840" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="180481" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="47040" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_45" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_45">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="47040" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="35521" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="47040" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_46" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_46">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_1" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="7840" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="47040" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="154560" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="7840" annotation="NONE"/>
+      <port kind="output" name="output_1" expr="7840" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_47" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_47">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="7840" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="180481" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="47040" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_48" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_48">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="47040" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="35521" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="47040" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_49" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_49">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="input_1" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="7840" annotation="NONE"/>
+      <port kind="input" name="input_1" expr="47040" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="154560" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="7840" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_50" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_50">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="7840" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="180481" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="47040" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_51" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_51">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="47040" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="35521" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="47040" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_52" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_52">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="47040" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="309120" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="15680" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_53" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_53">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="uint8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="15680" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="445442" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="1280" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_54" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_54">
+        <param direction="IN" isConfig="false" name="input_0" type="uint8_t"/>
+        <param direction="IN" isConfig="false" name="weights_0" type="int8_t"/>
+        <param direction="OUT" isConfig="false" name="output_0" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="1280" annotation="NONE"/>
+      <port kind="input" name="weights_0" expr="1285000" annotation="NONE"/>
+      <port kind="output" name="output_0" expr="1000" annotation="NONE"/>
+    </node>
+    <node id="EPOCH_55" kind="actor" period="0">
+      <data key="graph_desc">Code/include/mobilenetv2_article_224_qdq_int8_epochs_epochs.h</data>
+      <loop name="epoch_55">
+        <param direction="IN" isConfig="false" name="input_0" type="int8_t"/>
+      </loop>
+      <port kind="input" name="input_0" expr="1000" annotation="NONE"/>
+    </node>
+    <edge kind="fifo" source="EPOCH_1" sourceport="output_0" target="EPOCH_2" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_2" sourceport="output_0" target="EPOCH_3" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_3" sourceport="output_0" target="EPOCH_4" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_4" sourceport="output_0" target="EPOCH_5" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_5" sourceport="output_0" target="EPOCH_6" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_6" sourceport="output_0" target="EPOCH_7" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_7" sourceport="output_0" target="EPOCH_8" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_7" sourceport="output_0" target="EPOCH_10" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_8" sourceport="output_0" target="EPOCH_9" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_9" sourceport="output_0" target="EPOCH_10" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_10" sourceport="output_0" target="EPOCH_11" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_11" sourceport="output_0" target="EPOCH_12" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_12" sourceport="output_0" target="EPOCH_13" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_13" sourceport="output_0" target="EPOCH_14" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_13" sourceport="output_0" target="EPOCH_16" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_14" sourceport="output_0" target="EPOCH_15" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_15" sourceport="output_0" target="EPOCH_16" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_16" sourceport="output_0" target="EPOCH_17" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_16" sourceport="output_0" target="EPOCH_19" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_17" sourceport="output_0" target="EPOCH_18" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_18" sourceport="output_0" target="EPOCH_19" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_19" sourceport="output_0" target="EPOCH_20" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_20" sourceport="output_0" target="EPOCH_21" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_21" sourceport="output_0" target="EPOCH_22" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_22" sourceport="output_0" target="EPOCH_23" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_22" sourceport="output_0" target="EPOCH_25" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_23" sourceport="output_0" target="EPOCH_24" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_24" sourceport="output_0" target="EPOCH_25" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_25" sourceport="output_0" target="EPOCH_26" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_25" sourceport="output_0" target="EPOCH_28" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_26" sourceport="output_0" target="EPOCH_27" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_27" sourceport="output_0" target="EPOCH_28" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_28" sourceport="output_0" target="EPOCH_29" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_28" sourceport="output_0" target="EPOCH_31" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_29" sourceport="output_0" target="EPOCH_30" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_30" sourceport="output_0" target="EPOCH_31" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_31" sourceport="output_0" target="EPOCH_32" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_32" sourceport="output_0" target="EPOCH_33" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_33" sourceport="output_0" target="EPOCH_34" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_34" sourceport="output_0" target="EPOCH_35" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_34" sourceport="output_0" target="EPOCH_37" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_35" sourceport="output_0" target="EPOCH_36" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_36" sourceport="output_0" target="EPOCH_37" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_37" sourceport="output_0" target="EPOCH_38" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_37" sourceport="output_0" target="EPOCH_40" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_38" sourceport="output_0" target="EPOCH_39" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_39" sourceport="output_0" target="EPOCH_40" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_40" sourceport="output_0" target="EPOCH_41" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_41" sourceport="output_0" target="EPOCH_42" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_42" sourceport="output_0" target="EPOCH_43" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_43" sourceport="output_0" target="EPOCH_44" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_43" sourceport="output_0" target="EPOCH_46" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_44" sourceport="output_0" target="EPOCH_45" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_45" sourceport="output_0" target="EPOCH_46" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_46" sourceport="output_0" target="EPOCH_47" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_46" sourceport="output_0" target="EPOCH_49" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_47" sourceport="output_0" target="EPOCH_48" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_48" sourceport="output_0" target="EPOCH_49" targetport="input_1" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_49" sourceport="output_0" target="EPOCH_50" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_50" sourceport="output_0" target="EPOCH_51" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_51" sourceport="output_0" target="EPOCH_52" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_52" sourceport="output_0" target="EPOCH_53" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="EPOCH_53" sourceport="output_0" target="EPOCH_54" targetport="input_0" type="uint8_t"/>
+    <edge kind="fifo" source="EPOCH_54" sourceport="output_0" target="EPOCH_55" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="LOAD_INPUT_0" sourceport="output" target="EPOCH_1" targetport="input_0" type="int8_t"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_1" sourceport="output" target="EPOCH_1" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_0" target="LOAD_WEIGHTS_1" targetport="offset"/>
+    <edge kind="dependency" source="size_1" target="LOAD_WEIGHTS_1" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_2" sourceport="output" target="EPOCH_2" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1" target="LOAD_WEIGHTS_2" targetport="offset"/>
+    <edge kind="dependency" source="size_1057" target="LOAD_WEIGHTS_2" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_3" sourceport="output" target="EPOCH_3" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1058" target="LOAD_WEIGHTS_3" targetport="offset"/>
+    <edge kind="dependency" source="size_1345" target="LOAD_WEIGHTS_3" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_4" sourceport="output" target="EPOCH_4" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_2403" target="LOAD_WEIGHTS_4" targetport="offset"/>
+    <edge kind="dependency" source="size_609" target="LOAD_WEIGHTS_4" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_5" sourceport="output" target="EPOCH_5" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_3012" target="LOAD_WEIGHTS_5" targetport="offset"/>
+    <edge kind="dependency" source="size_2113" target="LOAD_WEIGHTS_5" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_6" sourceport="output" target="EPOCH_6" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_5125" target="LOAD_WEIGHTS_6" targetport="offset"/>
+    <edge kind="dependency" source="size_4033" target="LOAD_WEIGHTS_6" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_7" sourceport="output" target="EPOCH_7" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_9158" target="LOAD_WEIGHTS_7" targetport="offset"/>
+    <edge kind="dependency" source="size_2448" target="LOAD_WEIGHTS_7" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_8" sourceport="output" target="EPOCH_8" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_11606" target="LOAD_WEIGHTS_8" targetport="offset"/>
+    <edge kind="dependency" source="size_4321" target="LOAD_WEIGHTS_8" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_9" sourceport="output" target="EPOCH_9" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_15927" target="LOAD_WEIGHTS_9" targetport="offset"/>
+    <edge kind="dependency" source="size_6049" target="LOAD_WEIGHTS_9" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_10" sourceport="output" target="EPOCH_10" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_21976" target="LOAD_WEIGHTS_10" targetport="offset"/>
+    <edge kind="dependency" source="size_3600" target="LOAD_WEIGHTS_10" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_11" sourceport="output" target="EPOCH_11" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_25576" target="LOAD_WEIGHTS_11" targetport="offset"/>
+    <edge kind="dependency" source="size_4321" target="LOAD_WEIGHTS_11" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_12" sourceport="output" target="EPOCH_12" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_29897" target="LOAD_WEIGHTS_12" targetport="offset"/>
+    <edge kind="dependency" source="size_6049" target="LOAD_WEIGHTS_12" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_13" sourceport="output" target="EPOCH_13" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_35946" target="LOAD_WEIGHTS_13" targetport="offset"/>
+    <edge kind="dependency" source="size_4800" target="LOAD_WEIGHTS_13" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_14" sourceport="output" target="EPOCH_14" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_40746" target="LOAD_WEIGHTS_14" targetport="offset"/>
+    <edge kind="dependency" source="size_7297" target="LOAD_WEIGHTS_14" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_15" sourceport="output" target="EPOCH_15" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_48043" target="LOAD_WEIGHTS_15" targetport="offset"/>
+    <edge kind="dependency" source="size_8065" target="LOAD_WEIGHTS_15" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_16" sourceport="output" target="EPOCH_16" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_56108" target="LOAD_WEIGHTS_16" targetport="offset"/>
+    <edge kind="dependency" source="size_6336" target="LOAD_WEIGHTS_16" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_17" sourceport="output" target="EPOCH_17" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_62444" target="LOAD_WEIGHTS_17" targetport="offset"/>
+    <edge kind="dependency" source="size_7297" target="LOAD_WEIGHTS_17" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_18" sourceport="output" target="EPOCH_18" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_69741" target="LOAD_WEIGHTS_18" targetport="offset"/>
+    <edge kind="dependency" source="size_8065" target="LOAD_WEIGHTS_18" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_19" sourceport="output" target="EPOCH_19" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_77806" target="LOAD_WEIGHTS_19" targetport="offset"/>
+    <edge kind="dependency" source="size_6336" target="LOAD_WEIGHTS_19" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_20" sourceport="output" target="EPOCH_20" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_84142" target="LOAD_WEIGHTS_20" targetport="offset"/>
+    <edge kind="dependency" source="size_7297" target="LOAD_WEIGHTS_20" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_21" sourceport="output" target="EPOCH_21" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_91439" target="LOAD_WEIGHTS_21" targetport="offset"/>
+    <edge kind="dependency" source="size_8065" target="LOAD_WEIGHTS_21" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_22" sourceport="output" target="EPOCH_22" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_99504" target="LOAD_WEIGHTS_22" targetport="offset"/>
+    <edge kind="dependency" source="size_12672" target="LOAD_WEIGHTS_22" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_23" sourceport="output" target="EPOCH_23" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_112176" target="LOAD_WEIGHTS_23" targetport="offset"/>
+    <edge kind="dependency" source="size_26881" target="LOAD_WEIGHTS_23" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_24" sourceport="output" target="EPOCH_24" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_139057" target="LOAD_WEIGHTS_24" targetport="offset"/>
+    <edge kind="dependency" source="size_9217" target="LOAD_WEIGHTS_24" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_25" sourceport="output" target="EPOCH_25" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_148274" target="LOAD_WEIGHTS_25" targetport="offset"/>
+    <edge kind="dependency" source="size_24972" target="LOAD_WEIGHTS_25" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_26" sourceport="output" target="EPOCH_26" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_173246" target="LOAD_WEIGHTS_26" targetport="offset"/>
+    <edge kind="dependency" source="size_26881" target="LOAD_WEIGHTS_26" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_27" sourceport="output" target="EPOCH_27" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_200127" target="LOAD_WEIGHTS_27" targetport="offset"/>
+    <edge kind="dependency" source="size_9217" target="LOAD_WEIGHTS_27" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_28" sourceport="output" target="EPOCH_28" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_209344" target="LOAD_WEIGHTS_28" targetport="offset"/>
+    <edge kind="dependency" source="size_24972" target="LOAD_WEIGHTS_28" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_29" sourceport="output" target="EPOCH_29" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_234316" target="LOAD_WEIGHTS_29" targetport="offset"/>
+    <edge kind="dependency" source="size_26881" target="LOAD_WEIGHTS_29" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_30" sourceport="output" target="EPOCH_30" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_261197" target="LOAD_WEIGHTS_30" targetport="offset"/>
+    <edge kind="dependency" source="size_9217" target="LOAD_WEIGHTS_30" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_31" sourceport="output" target="EPOCH_31" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_270414" target="LOAD_WEIGHTS_31" targetport="offset"/>
+    <edge kind="dependency" source="size_24972" target="LOAD_WEIGHTS_31" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_32" sourceport="output" target="EPOCH_32" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_295386" target="LOAD_WEIGHTS_32" targetport="offset"/>
+    <edge kind="dependency" source="size_26881" target="LOAD_WEIGHTS_32" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_33" sourceport="output" target="EPOCH_33" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_322267" target="LOAD_WEIGHTS_33" targetport="offset"/>
+    <edge kind="dependency" source="size_9217" target="LOAD_WEIGHTS_33" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_34" sourceport="output" target="EPOCH_34" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_331484" target="LOAD_WEIGHTS_34" targetport="offset"/>
+    <edge kind="dependency" source="size_37440" target="LOAD_WEIGHTS_34" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_35" sourceport="output" target="EPOCH_35" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_368924" target="LOAD_WEIGHTS_35" targetport="offset"/>
+    <edge kind="dependency" source="size_87553" target="LOAD_WEIGHTS_35" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_36" sourceport="output" target="EPOCH_36" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_456477" target="LOAD_WEIGHTS_36" targetport="offset"/>
+    <edge kind="dependency" source="size_42625" target="LOAD_WEIGHTS_36" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_37" sourceport="output" target="EPOCH_37" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_499102" target="LOAD_WEIGHTS_37" targetport="offset"/>
+    <edge kind="dependency" source="size_55872" target="LOAD_WEIGHTS_37" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_38" sourceport="output" target="EPOCH_38" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_554974" target="LOAD_WEIGHTS_38" targetport="offset"/>
+    <edge kind="dependency" source="size_87553" target="LOAD_WEIGHTS_38" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_39" sourceport="output" target="EPOCH_39" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_642527" target="LOAD_WEIGHTS_39" targetport="offset"/>
+    <edge kind="dependency" source="size_42625" target="LOAD_WEIGHTS_39" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_40" sourceport="output" target="EPOCH_40" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_685152" target="LOAD_WEIGHTS_40" targetport="offset"/>
+    <edge kind="dependency" source="size_55872" target="LOAD_WEIGHTS_40" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_41" sourceport="output" target="EPOCH_41" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_741024" target="LOAD_WEIGHTS_41" targetport="offset"/>
+    <edge kind="dependency" source="size_87553" target="LOAD_WEIGHTS_41" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_42" sourceport="output" target="EPOCH_42" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_828577" target="LOAD_WEIGHTS_42" targetport="offset"/>
+    <edge kind="dependency" source="size_26497" target="LOAD_WEIGHTS_42" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_43" sourceport="output" target="EPOCH_43" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_855074" target="LOAD_WEIGHTS_43" targetport="offset"/>
+    <edge kind="dependency" source="size_93120" target="LOAD_WEIGHTS_43" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_44" sourceport="output" target="EPOCH_44" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_948194" target="LOAD_WEIGHTS_44" targetport="offset"/>
+    <edge kind="dependency" source="size_180481" target="LOAD_WEIGHTS_44" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_45" sourceport="output" target="EPOCH_45" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1128675" target="LOAD_WEIGHTS_45" targetport="offset"/>
+    <edge kind="dependency" source="size_35521" target="LOAD_WEIGHTS_45" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_46" sourceport="output" target="EPOCH_46" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1164196" target="LOAD_WEIGHTS_46" targetport="offset"/>
+    <edge kind="dependency" source="size_154560" target="LOAD_WEIGHTS_46" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_47" sourceport="output" target="EPOCH_47" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1318756" target="LOAD_WEIGHTS_47" targetport="offset"/>
+    <edge kind="dependency" source="size_180481" target="LOAD_WEIGHTS_47" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_48" sourceport="output" target="EPOCH_48" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1499237" target="LOAD_WEIGHTS_48" targetport="offset"/>
+    <edge kind="dependency" source="size_35521" target="LOAD_WEIGHTS_48" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_49" sourceport="output" target="EPOCH_49" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1534758" target="LOAD_WEIGHTS_49" targetport="offset"/>
+    <edge kind="dependency" source="size_154560" target="LOAD_WEIGHTS_49" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_50" sourceport="output" target="EPOCH_50" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1689318" target="LOAD_WEIGHTS_50" targetport="offset"/>
+    <edge kind="dependency" source="size_180481" target="LOAD_WEIGHTS_50" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_51" sourceport="output" target="EPOCH_51" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1869799" target="LOAD_WEIGHTS_51" targetport="offset"/>
+    <edge kind="dependency" source="size_35521" target="LOAD_WEIGHTS_51" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_52" sourceport="output" target="EPOCH_52" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_1905320" target="LOAD_WEIGHTS_52" targetport="offset"/>
+    <edge kind="dependency" source="size_309120" target="LOAD_WEIGHTS_52" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_53" sourceport="output" target="EPOCH_53" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_2214440" target="LOAD_WEIGHTS_53" targetport="offset"/>
+    <edge kind="dependency" source="size_445442" target="LOAD_WEIGHTS_53" targetport="size"/>
+    <edge kind="fifo" source="LOAD_WEIGHTS_54" sourceport="output" target="EPOCH_54" targetport="weights_0" type="int8_t"/>
+    <edge kind="dependency" source="offset_2659882" target="LOAD_WEIGHTS_54" targetport="offset"/>
+    <edge kind="dependency" source="size_1285000" target="LOAD_WEIGHTS_54" targetport="size"/>
+    <edge kind="dependency" source="InputSize_150528" target="LOAD_INPUT_0" targetport="InputSize"/>
+  </graph>
+</graphml>

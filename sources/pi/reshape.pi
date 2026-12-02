@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns">
+    <graph edgedefault="directed">
+        <data key="name">reshape</data>
+        <node id="inputSize" kind="cfg_in_iface" />
+        <node id="outputSize" kind="cfg_in_iface" />
+        <node id="input_0" kind="src">
+            <port annotation="NONE" expr="inputSize" kind="output" name="input_0" />
+        </node>
+        <node id="input_1" kind="src">
+            <port annotation="NONE" expr="2" kind="output" name="input_1" />
+        </node>
+        <node id="output_0" kind="snk">
+            <port annotation="NONE" expr="outputSize" kind="input" name="output_0" />
+        </node>
+        <node id="reshape" kind="actor">
+            <data key="graph_desc">/Code/include/runtime/mnist-12_actors.h</data>
+            <loop name="reshape">
+                <param direction="IN" isConfig="true" name="inputSize" type="int" />
+                <param direction="IN" isConfig="true" name="outputSize" type="int" />
+                <param direction="IN" isConfig="false" name="input_0" type="float" />
+                <param direction="IN" isConfig="false" name="input_1" type="int64_t" />
+                <param direction="OUT" isConfig="false" name="output_0" type="float" />
+            </loop>
+            <port kind="cfg_input" name="inputSize" />
+            <port kind="cfg_input" name="outputSize" />
+            <port annotation="NONE" expr="1" kind="input" name="input_0" />
+            <port annotation="NONE" expr="2" kind="input" name="input_1" />
+            <port annotation="NONE" expr="1" kind="output" name="output_0" />
+        </node>
+        <edge kind="fifo" type="float" source="input_0" sourceport="input_0" target="reshape" targetport="input_0" />
+        <edge kind="fifo" type="int64_t" source="input_1" sourceport="input_1" target="reshape" targetport="input_1" />
+        <edge kind="fifo" type="float" source="reshape" sourceport="output_0" target="output_0" targetport="output_0" />
+        <edge kind="dependency" source="inputSize" target="reshape" targetport="inputSize" />
+        <edge kind="dependency" source="inputSize" target="input_0" />
+        <edge kind="dependency" source="outputSize" target="reshape" targetport="outputSize" />
+        <edge kind="dependency" source="outputSize" target="output_0" />
+    </graph>
+</graphml>
